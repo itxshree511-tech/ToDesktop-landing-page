@@ -1,0 +1,1129 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="shortcut icon" href="assets/Logo.png" type="image/x-icon">
+  <link href="./output.css" rel="stylesheet">
+  <title>ToDesktop</title>
+
+</head>
+
+<body class=" overflow-x-hidden">
+
+  <!-- Navbar -->
+
+  <nav class="p-3 bg-white flex justify-between items-center">
+    <a href="#" class="flex gap-2 items-center flex-1 ">
+      <img class="max-w-12 max-h-12 object-cover" src="assets/imgi_1_asset 0.png" alt="Logo">
+      <span class="text-lg font-medium font-poppins ">ToDesktop</span>
+    </a>
+
+    <!-- NAV-MENU -->
+
+    <div class="hidden lg:flex gap-12  items-center  ">
+      <a href="#" class="font-medium hover:text-blue-600 ">Pricing</a>
+      <a href="#" class="font-medium hover:text-blue-600 ">Docs</a>
+      <a href="#" class="font-medium hover:text-blue-600 ">Changelog</a>
+      <a href="#" class="font-medium hover:text-blue-600 ">Blogs</a>
+      <a href="#" class="font-medium hover:text-blue-600 ">Login</a>
+
+    </div>
+    <div class="hidden lg:flex flex-1 justify-end ">
+
+      <button class="flex items-center gap-2 border-2 border-gray-400 px-2 py-2 rounded-lg hover:border-gray-500 ">
+        <img src="assets/side.svg" alt="">
+        <span>Electron Developers</span>
+        <i class="fa-sharp fa-solid fa-arrow-right"></i>
+      </button>
+    </div>
+
+    <button class="p-2 lg:hidden" onclick="handelmenu()">
+      <i class="fa-sharp fa-solid fa-bars"></i>
+    </button>
+
+
+    <!-- Mobile nav -->
+
+    <div id="nav-dailog" class="hidden fixed z-10 lg:hidden bg-white inset-0 p-3">
+      <div id="nav-bar" class="flex justify-between">
+        <a href="#" class="flex gap-2 items-center  ">
+          <img class="max-w-12 max-h-12 object-cover" src="assets/imgi_1_asset 0.png" alt="Logo">
+          <span class="text-lg font-medium font-poppins">ToDesktop</span>
+        </a>
+
+        <button class="p-2 lg:hidden" onclick="handelmenu()">
+          <i class="fa-sharp fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div class="mt-6 ">
+        <a href="#" class="font-medium m-3 p-3 hover:bg-gray-500 block rounded-lg">Pricing</a>
+        <a href="#" class="font-medium m-3 p-3 hover:bg-gray-500 block rounded-lg">Docs</a>
+        <a href="#" class="font-medium m-3 p-3 hover:bg-gray-500 block rounded-lg">Changelog</a>
+        <a href="#" class="font-medium m-3 p-3 hover:bg-gray-500 block rounded-lg">Blogs</a>
+        <a href="#" class="font-medium m-3 p-3 hover:bg-gray-500 block rounded-lg">Login</a>
+      </div>
+      <div>
+
+        <button class="mt-6 w-full flex items-center gap-2  m-3 p-3 px-2 py-2 rounded-lg hover:bg-gray-500 ">
+          <img src="assets/side.svg" alt="">
+          <span>Electron Developers</span>
+          <i class="fa-sharp fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+
+    </div>
+
+  </nav>
+  <!-- main -->
+
+  <main>
+
+
+    <!-- Hero section  -->
+    <div id="hero"
+      class="min-h-screen w-full overflow-hidden bg-gradient-to-b from-purple-200 via-orange-200 to-transparent">
+      <div id="hero-container" class=" max-w-4xl mx-auto px-6 pb-32 flex flex-col sm:items-center sm:text-center  ">
+        <div id="version-text"
+          class="mt-6 flex gap-2 items-center justify-center border-2 border-yellow-400 rounded-lg p-2  cursor-pointer w-fit shadow-md hover:shadow-lg hover:-translate-y-1 transition group sm:mt-20">
+          <div class="w-3 h-3 bg-amber-400 rounded-full border-amber-600 border-2 "></div>
+          <p class="text-amber-800"><span class="text-amber-500">v0.21.1:</span> Find-in-page bug fixes</p>
+          <i
+            class="fa-sharp fa-solid fa-arrow-right text-yellow-500 group-hover:translate-x-1 transition duration-300"></i>
+
+        </div>
+        <!-- hero-features -->
+        <div id="company-container">
+          <div class="hidden sm:flex gap-6 mt-8 items-center justify-center">
+            <div class="flex items-center text-gray-500 gap-2">
+              <i class="fa-solid fa-file-code"></i>
+              <p>Code Optional</p>
+            </div>
+            <div class="flex items-center text-gray-500 gap-2">
+              <i class="fa-duotone fa-solid fa-hand-back-fist"></i>
+              <p>Drag & drop builder</p>
+            </div>
+            <div class="flex items-center text-gray-500 gap-2">
+              <i class="fa-solid fa-laptop "></i>
+              <p>Windows, Mac, Linux</p>
+            </div>
+          </div>
+          <h1
+            class="text-4xl font-semibold text-gray-800 font-poppins leading-snug mt-6 sm:text-7xl sm:leading-none sm:mt-8">
+            Web app to desktop app in minutes
+          </h1>
+          <p class="text-2xl mt-5 text-gray-700 sm:text-3xl sm:mt-8 ">Take your web app codebase and transform it into a
+            cross platform desktop app with native
+            functionality.</p>
+          <div id="button-container" class="mt-12 flex gap-4 flex-col sm:flex-row">
+
+            <a href="https://github.com/itxshree511-tech?tab=repositories" target="_blank"><button
+                class="px-8 py-3  font-semibold rounded-lg bg-blue-700 text-white shadow-sm cursor-pointer hover:bg-blue-500">
+                Download now
+              </button></a>
+            <a href="https://github.com/itxshree511-tech?tab=repositories" target="_blank"><button
+                class="px-8 py-3  font-semibold rounded-lg bg-white border-2 border-gray-400 cursor-pointer hover:border-gray-300">Read
+                Docs</button></a>
+          </div>
+        </div>
+
+
+        <div id="container-component" class="flex flex-col gap-17 mt-8">
+          <div id="container-add" class="flex justify-center  gap-2">
+            <img class="translate-y-2" src="assets/imgi_3_asset 2.svg" alt="">
+            <span class="font-medium">APPS POWERED BY TODESKTOP</span>
+            <img class="-scale-x-100 translate-y-2" src="assets/imgi_3_asset 2.svg" alt="">
+          </div>
+
+
+
+          <!-- line one -->
+
+          <div id="container-group" class="flex flex-col gap-6 w-full overflow-hidden">
+            <div id="line-1"
+              class="flex gap-9 md:gap-15 w-full overflow-hidden -translate-x-48 md:-translate-x-10 transition-transform ease-linear">
+              <div
+                class="flex flex-col items-center justify-center min-w-24 min-h-24 bg-white rounded-lg border-2 border-gray-400 ">
+                <img class="w-12 h-12 sm:w-16 sm:h-16" src="assets/imgi_4_asset 3.png" alt="">
+                <span class="text-[10px] sm:text-[14px] font-semibold">Unbounce1
+                </span>
+
+              </div>
+              <div
+                class="flex flex-col items-center justify-center min-w-24 min-h-24 bg-white rounded-lg border-2 border-gray-400 ">
+                <img class="w-12 h-12 sm:w-16 sm:h-16" src="assets/imgi_5_asset 4.png" alt="">
+                <span class="text-[10px] sm:text-[14px] font-semibold">LifeAt
+                </span>
+
+              </div>
+              <div
+                class="flex flex-col items-center justify-center min-w-24 min-h-24 bg-white rounded-lg border-2 border-gray-400 ">
+                <img class="w-12 h-12 sm:w-16 sm:h-16" src="assets/imgi_6_asset 5.png" alt="">
+                <span class="text-[10px] sm:text-[14px] font-semibold">Convy
+                </span>
+
+              </div>
+              <div
+                class="flex flex-col items-center justify-center min-w-24 min-h-24 bg-white rounded-lg border-2 border-gray-400 ">
+                <img class="w-12 h-12 sm:w-16 sm:h-16" src="assets/imgi_7_asset 6.png" alt="">
+                <span class="text-[10px] sm:text-[14px] font-semibold">Morgen
+                </span>
+
+              </div>
+              <div
+                class="flex flex-col items-center justify-center min-w-24 min-h-24 bg-white rounded-lg border-2 border-gray-400 ">
+                <img class="w-12 h-12 sm:w-16 sm:h-16" src="assets/imgi_8_asset 7.png" alt="">
+                <span class="text-[10px] sm:text-[14px] font-semibold">Campsite
+                </span>
+
+              </div>
+              <div
+                class="flex flex-col items-center justify-center min-w-24 min-h-24 bg-white rounded-lg border-2 border-gray-400 ">
+                <img class="w-12 h-12 sm:w-16 sm:h-16" src="assets/imgi_9_asset 8.png" alt="">
+                <span class="text-[10px] sm:text-[14px] font-semibold">Rise
+                </span>
+
+              </div>
+              <div
+                class="flex flex-col items-center justify-center min-w-24 min-h-24 bg-white rounded-lg border-2 border-gray-400 ">
+                <img class="w-12 h-12 sm:w-16 sm:h-16" src="assets/imgi_10_asset 9.png" alt="">
+                <span class="text-[10px] sm:text-[14px] font-semibold">ClickUp
+                </span>
+
+              </div>
+              <div
+                class="flex flex-col items-center justify-center min-w-24 min-h-24 bg-white rounded-lg border-2 border-gray-400 ">
+                <img class="w-12 h-12 sm:w-16 sm:h-16" src="assets/imgi_11_asset 10.png" alt="">
+                <span class="text-[10px] sm:text-[14px] font-semibold">Notion
+                </span>
+
+              </div>
+              <div
+                class="flex flex-col items-center justify-center min-w-24 min-h-24 bg-white rounded-lg border-2 border-gray-400 ">
+                <img class="w-12 h-12 sm:w-16 sm:h-16" src="assets/imgi_12_asset 11.png" alt="">
+                <span class="text-[10px] sm:text-[14px] font-semibold">Sunsama
+                </span>
+
+              </div>
+              <div
+                class="flex flex-col items-center justify-center min-w-24 min-h-24 bg-white rounded-lg border-2 border-gray-400 ">
+                <img class="w-12 h-12 sm:w-16 sm:h-16" src="assets/imgi_13_asset 12.png" alt="">
+                <span class="text-[10px] sm:text-[14px] font-semibold">Beeper
+                </span>
+
+              </div>
+              <div
+                class="flex flex-col items-center justify-center min-w-24 min-h-24 bg-white rounded-lg border-2 border-gray-400 ">
+                <img class="w-12 h-12 sm:w-16 sm:h-16" src="assets/imgi_14_asset 13.png" alt="">
+                <span class="text-[10px] sm:text-[14px] font-semibold">Cal
+                </span>
+
+              </div>
+              <div
+                class="flex flex-col items-center justify-center min-w-24 min-h-24 bg-white rounded-lg border-2 border-gray-400 ">
+                <img class="w-12 h-12 sm:w-16 sm:h-16" src="assets/imgi_15_asset 14.png" alt="">
+                <span class="text-[10px] sm:text-[14px] font-semibold">Webstudio
+                </span>
+
+              </div>
+            </div>
+
+
+            <!-- line two -->
+
+            <div id="line-2"
+              class="flex gap-9 md:gap-15 w-full overflow-hidden translate-x-36 transition-transform ease-linear">
+              <div
+                class="flex flex-col items-center justify-center min-w-24 min-h-24 bg-white rounded-lg border-2 border-gray-400 ">
+                <img class="w-12 h-12 sm:w-16 sm:h-16" src="assets/imgi_16_asset 15.png" alt="">
+                <span class="text-[10px] sm:text-[14px] font-semibold">Unbounce1
+                </span>
+
+              </div>
+              <div
+                class="flex flex-col items-center justify-center min-w-24 min-h-24 bg-white rounded-lg border-2 border-gray-400 ">
+                <img class="w-12 h-12 sm:w-16 sm:h-16" src="assets/imgi_17_asset 16.png" alt="">
+                <span class="text-[10px] sm:text-[14px] font-semibold">Unbounce1
+                </span>
+
+              </div>
+              <div
+                class="flex flex-col items-center justify-center min-w-24 min-h-24 bg-white rounded-lg border-2 border-gray-400 ">
+                <img class="w-12 h-12 sm:w-16 sm:h-16" src="assets/imgi_18_asset 17.png" alt="">
+                <span class="text-[10px] sm:text-[14px] font-semibold">Unbounce1
+                </span>
+
+              </div>
+              <div
+                class="flex flex-col items-center justify-center min-w-24 min-h-24 bg-white rounded-lg border-2 border-gray-400 ">
+                <img class="w-12 h-12 sm:w-16 sm:h-16" src="assets/imgi_19_asset 18.png" alt="">
+                <span class="text-[10px] sm:text-[14px] font-semibold">Unbounce1
+                </span>
+
+              </div>
+              <div
+                class="flex flex-col items-center justify-center min-w-24 min-h-24 bg-white rounded-lg border-2 border-gray-400 ">
+                <img class="w-12 h-12 sm:w-16 sm:h-16" src="assets/imgi_20_asset 19.png" alt="">
+                <span class="text-[10px] sm:text-[14px] font-semibold">Moises
+                </span>
+
+              </div>
+              <div
+                class="flex flex-col items-center justify-center min-w-24 min-h-24 bg-white rounded-lg border-2 border-gray-400 ">
+                <img class="w-12 h-12 sm:w-16 sm:h-16" src="assets/imgi_21_asset 20.png" alt="">
+                <span class="text-[10px] sm:text-[14px] font-semibold">Basedash
+                </span>
+
+              </div>
+              <div
+                class="flex flex-col items-center justify-center min-w-24 min-h-24 bg-white rounded-lg border-2 border-gray-400 ">
+                <img class="w-12 h-12 sm:w-16 sm:h-16" src="assets/imgi_22_asset 21.png" alt="">
+                <span class="text-[10px] sm:text-[14px] font-semibold">Cursor
+                </span>
+
+              </div>
+              <div
+                class="flex flex-col items-center justify-center min-w-24 min-h-24 bg-white rounded-lg border-2 border-gray-400 ">
+                <img class="w-12 h-12 sm:w-16 sm:h-16" src="assets/imgi_23_asset 22.png" alt="">
+                <span class="text-[10px] sm:text-[14px] font-semibold">Linear
+                </span>
+
+              </div>
+              <div
+                class="flex flex-col items-center justify-center min-w-24 min-h-24 bg-white rounded-lg border-2 border-gray-400 ">
+                <img class="w-12 h-12 sm:w-16 sm:h-16" src="assets/imgi_24_asset 23.png" alt="">
+                <span class="text-[10px] sm:text-[14px] font-semibold">Voiceflow
+                </span>
+
+              </div>
+              <div
+                class="flex flex-col items-center justify-center min-w-24 min-h-24 bg-white rounded-lg border-2 border-gray-400 ">
+                <img class="w-12 h-12 sm:w-16 sm:h-16" src="assets/imgi_25_asset 24.png" alt="">
+                <span class="text-[10px] sm:text-[14px] font-semibold">Kitemaker
+                </span>
+
+              </div>
+              <div
+                class="flex flex-col items-center justify-center min-w-24 min-h-24 bg-white rounded-lg border-2 border-gray-400 ">
+                <img class="w-12 h-12 sm:w-16 sm:h-16" src="assets/imgi_26_asset 25.png" alt="">
+                <span class="text-[10px] sm:text-[14px] font-semibold">Cron
+                </span>
+
+              </div>
+              <div
+                class="flex flex-col items-center justify-center min-w-24 min-h-24 bg-white rounded-lg border-2 border-gray-400 ">
+                <img class="w-12 h-12 sm:w-16 sm:h-16" src="assets/imgi_27_asset 26.png" alt="">
+                <span class="text-[10px] sm:text-[14px] font-semibold">Unbounce1
+                </span>
+
+              </div>
+            </div>
+
+
+            <!-- line 3 for sm -->
+            <div id="line-3"
+              class="flex md:hidden gap-9 w-full overflow-hidden -translate-x-48 transition-transform ease-linear">
+              <div
+                class="flex flex-col items-center justify-center min-w-24 min-h-24 bg-white rounded-lg border-2 border-gray-400 ">
+                <img class="w-12 h-12 sm:w-16 sm:h-16" src="assets/imgi_5_asset 4.png" alt="">
+                <span class="text-[10px] sm:text-[14px] font-semibold">LifeAt
+                </span>
+
+              </div>
+              <div
+                class="flex flex-col items-center justify-center min-w-24 min-h-24 bg-white rounded-lg border-2 border-gray-400 ">
+                <img class="w-12 h-12 sm:w-16 sm:h-16" src="assets/imgi_6_asset 5.png" alt="">
+                <span class="text-[10px] sm:text-[14px] font-semibold">Convy
+                </span>
+
+              </div>
+              <div
+                class="flex flex-col items-center justify-center min-w-24 min-h-24 bg-white rounded-lg border-2 border-gray-400 ">
+                <img class="w-12 h-12 sm:w-16 sm:h-16" src="assets/imgi_9_asset 8.png" alt="">
+                <span class="text-[10px] sm:text-[14px] font-semibold">Rise
+                </span>
+
+              </div>
+              <div
+                class="flex flex-col items-center justify-center min-w-24 min-h-24 bg-white rounded-lg border-2 border-gray-400 ">
+                <img class="w-12 h-12 sm:w-16 sm:h-16" src="assets/imgi_10_asset 9.png" alt="">
+                <span class="text-[10px] sm:text-[14px] font-semibold">ClickUp
+                </span>
+
+              </div>
+              <div
+                class="flex flex-col items-center justify-center min-w-24 min-h-24 bg-white rounded-lg border-2 border-gray-400 ">
+                <img class="w-12 h-12 sm:w-16 sm:h-16" src="assets/imgi_7_asset 6.png" alt="">
+                <span class="text-[10px] sm:text-[14px] font-semibold">Morgen
+                </span>
+
+              </div>
+
+
+              <div
+                class="flex flex-col items-center justify-center min-w-24 min-h-24 bg-white rounded-lg border-2 border-gray-400 ">
+                <img class="w-12 h-12 sm:w-16 sm:h-16" src="assets/imgi_8_asset 7.png" alt="">
+                <span class="text-[10px] sm:text-[14px] font-semibold">Campsite
+                </span>
+
+              </div>
+              <div
+                class="flex flex-col items-center justify-center min-w-24 min-h-24 bg-white rounded-lg border-2 border-gray-400 ">
+                <img class="w-12 h-12 sm:w-16 sm:h-16" src="assets/imgi_11_asset 10.png" alt="">
+                <span class="text-[10px] sm:text-[14px] font-semibold">Notion
+                </span>
+
+              </div>
+              <div
+                class="flex flex-col items-center justify-center min-w-24 min-h-24 bg-white rounded-lg border-2 border-gray-400 ">
+                <img class="w-12 h-12 sm:w-16 sm:h-16" src="assets/imgi_12_asset 11.png" alt="">
+                <span class="text-[10px] sm:text-[14px] font-semibold">Sunsame
+                </span>
+
+              </div>
+
+              <div
+                class="flex flex-col items-center justify-center min-w-24 min-h-24 bg-white rounded-lg border-2 border-gray-400 ">
+                <img class="w-12 h-12 sm:w-16 sm:h-16" src="assets/imgi_14_asset 13.png" alt="">
+                <span class="text-[10px] sm:text-[14px] font-semibold">Sunsame
+                </span>
+
+              </div>
+              <div
+                class="flex flex-col items-center justify-center min-w-24 min-h-24 bg-white rounded-lg border-2 border-gray-400 ">
+                <img class="w-12 h-12 sm:w-16 sm:h-16" src="assets/imgi_17_asset 16.png" alt="">
+                <span class="text-[10px] sm:text-[14px] font-semibold">Cal.Com
+                </span>
+
+              </div>
+              <div
+                class="flex flex-col items-center justify-center min-w-24 min-h-24 bg-white rounded-lg border-2 border-gray-400 ">
+                <img class="w-12 h-12 sm:w-16 sm:h-16" src="assets/imgi_6_asset 5.png" alt="">
+                <span class="text-[10px] sm:text-[14px] font-semibold">Convy
+                </span>
+
+              </div>
+              <div
+                class="flex flex-col items-center justify-center min-w-24 min-h-24 bg-white rounded-lg border-2 border-gray-400 ">
+                <img class="w-12 h-12 sm:w-16 sm:h-16" src="assets/imgi_7_asset 6.png" alt="">
+                <span class="text-[10px] sm:text-[14px] font-semibold">Morgen
+                </span>
+
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+    <!-- Hero section -->
+
+    <div id="steps" class="px-6 mt-16 mx-auto max-w-7xl py-12 lg:px-8 lg:mt-24">
+      <h2 class="text-5xl sm:font-semibold mb-14">How it works</h2>
+      <div
+        class="border border-white rounded-lg  hover:border-yellow-400 px-8 py-12  flex flex-col lg:flex-row lg:gap-12 ">
+        <div class=" flex flex-col gap-6 lg:w-1/2">
+          <span
+            class="border-2 border-yellow-400 font-medium text-yellow-800 bg-yellow-50 w-fit px-2 py-1 rounded-sm hover:border-yellow-500 ">Step
+            1</span>
+          <h3 class="text-4xl font-medium ">Bootstrap straight from your web app</h3>
+          <p class="font-light text-lg ">Copy and paste your web app url into ToDesktop. Customise your app design, app
+            icon and window frame UI with no code.</p>
+          <!-- Grid sction -->
+
+          <ul class="grid grid-cols-2 gap-2 mt-4">
+            <li class="flex gap-4 justify-start items-center">
+              <i class="fa-solid fa-check text-gray-600"></i>
+              <a class="relative font-light text-lg after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-[2px] after:w-0 after:bg-gray-600 hover:after:w-full after:transition-all after:duration-300"
+                href="#">
+                Multiple Windows
+              </a>
+            </li>
+            <li class="flex gap-4 justify-start items-center">
+              <i class="fa-solid fa-check text-gray-600"></i>
+              <a class="relative font-light text-lg after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-[2px] after:w-0 after:bg-gray-600 hover:after:w-full after:transition-all after:duration-300"
+                href="#">
+                Menubar
+              </a>
+            </li>
+            <li class="flex gap-4 justify-start items-center">
+              <i class="fa-solid fa-check text-gray-600"></i>
+              <a class="relative font-light text-lg after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-[2px] after:w-0 after:bg-gray-600 hover:after:w-full after:transition-all after:duration-300"
+                href="#">
+                Offline support
+              </a>
+            </li>
+            <li class="flex gap-4 justify-start items-center">
+              <i class="fa-solid fa-check text-gray-600"></i>
+              <a class="relative font-light text-lg after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-[2px] after:w-0 after:bg-gray-600 hover:after:w-full after:transition-all after:duration-300"
+                href="#">
+                Customise able menus
+              </a>
+            </li>
+            <li class="flex gap-4 justify-start items-center">
+              <i class="fa-solid fa-check text-gray-600"></i>
+              <a class="relative font-light text-lg after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-[2px] after:w-0 after:bg-gray-600 hover:after:w-full after:transition-all after:duration-300"
+                href="#">
+                Lunch on startup
+              </a>
+            </li>
+            <li class="flex gap-4 justify-start items-center">
+              <i class="fa-solid fa-check text-gray-600"></i>
+              <a class="relative font-light text-lg after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-[2px] after:w-0 after:bg-gray-600 hover:after:w-full after:transition-all after:duration-300"
+                href="#">
+                Tabs(Mac only)
+              </a>
+            </li>
+
+          </ul>
+
+        </div>
+        <div class="pt-12">
+          <img src="assets/imgi_28_asset 66.svg" alt="">
+        </div>
+      </div>
+    </div>
+
+    <!-- Hero section 2 -->
+
+    <div id="steps" class="px-6 mx-auto max-w-7xl py-12 lg:px-8">
+
+      <div
+        class="border border-white rounded-lg  hover:border-yellow-400 px-8 py-12  flex flex-col lg:flex-row lg:gap-12 ">
+        <div class=" flex flex-col gap-6 lg:w-1/2">
+          <span
+            class="border-2 border-yellow-400 font-medium text-yellow-800 bg-yellow-50 w-fit px-2 py-1 rounded-sm hover:border-yellow-500 ">Step
+            2</span>
+          <h3 class="text-4xl font-medium ">Bootstrap straight from your web app</h3>
+          <p class="font-light text-lg ">Copy and paste your web app url into ToDesktop. Customise your app design, app
+            icon and window frame UI with no code.</p>
+          <!-- Grid sction -->
+
+          <ul class="grid grid-cols-2 gap-2 mt-4">
+            <li class="flex gap-4 justify-start items-center">
+              <i class="fa-solid fa-check text-gray-600"></i>
+              <a class="relative font-light text-lg after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-[2px] after:w-0 after:bg-gray-600 hover:after:w-full after:transition-all after:duration-300"
+                href="#">
+                Multiple Windows
+              </a>
+            </li>
+            <li class="flex gap-4 justify-start items-center">
+              <i class="fa-solid fa-check text-gray-600"></i>
+              <a class="relative font-light text-lg after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-[2px] after:w-0 after:bg-gray-600 hover:after:w-full after:transition-all after:duration-300"
+                href="#">
+                Menubar
+              </a>
+            </li>
+            <li class="flex gap-4 justify-start items-center">
+              <i class="fa-solid fa-check text-gray-600"></i>
+              <a class="relative font-light text-lg after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-[2px] after:w-0 after:bg-gray-600 hover:after:w-full after:transition-all after:duration-300"
+                href="#">
+                Offline support
+              </a>
+            </li>
+            <li class="flex gap-4 justify-start items-center">
+              <i class="fa-solid fa-check text-gray-600"></i>
+              <a class="relative font-light text-lg after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-[2px] after:w-0 after:bg-gray-600 hover:after:w-full after:transition-all after:duration-300"
+                href="#">
+                Customise able menus
+              </a>
+            </li>
+            <li class="flex gap-4 justify-start items-center">
+              <i class="fa-solid fa-check text-gray-600"></i>
+              <a class="relative font-light text-lg after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-[2px] after:w-0 after:bg-gray-600 hover:after:w-full after:transition-all after:duration-300"
+                href="#">
+                Lunch on startup
+              </a>
+            </li>
+            <li class="flex gap-4 justify-start items-center">
+              <i class="fa-solid fa-check text-gray-600"></i>
+              <a class="relative font-light text-lg after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-[2px] after:w-0 after:bg-gray-600 hover:after:w-full after:transition-all after:duration-300"
+                href="#">
+                Tabs(Mac only)
+              </a>
+            </li>
+
+          </ul>
+
+        </div>
+        <div class="pt-12">
+          <img src="assets/imgi_28_asset 66.svg" alt="">
+        </div>
+      </div>
+    </div>
+
+    <!-- Hero section 3 -->
+
+    <div id="steps" class="px-6  mx-auto max-w-7xl py-12 lg:px-8 ">
+
+      <div
+        class="border border-white rounded-lg  hover:border-yellow-400 px-8 py-12  flex flex-col lg:flex-row lg:gap-12 ">
+        <div class=" flex flex-col gap-6 lg:w-1/2">
+          <span
+            class="border-2 border-yellow-400 font-medium text-yellow-800 bg-yellow-50 w-fit px-2 py-1 rounded-sm hover:border-yellow-500 ">Step
+            3</span>
+          <h3 class="text-4xl font-medium ">Bootstrap straight from your web app</h3>
+          <p class="font-light text-lg ">Copy and paste your web app url into ToDesktop. Customise your app design, app
+            icon and window frame UI with no code.</p>
+          <!-- Grid sction -->
+
+          <ul class="grid grid-cols-2 gap-2 mt-4">
+            <li class="flex gap-4 justify-start items-center">
+              <i class="fa-solid fa-check text-gray-600"></i>
+              <a class="relative font-light text-lg after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-[2px] after:w-0 after:bg-gray-600 hover:after:w-full after:transition-all after:duration-300"
+                href="#">
+                Multiple Windows
+              </a>
+            </li>
+            <li class="flex gap-4 justify-start items-center">
+              <i class="fa-solid fa-check text-gray-600"></i>
+              <a class="relative font-light text-lg after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-[2px] after:w-0 after:bg-gray-600 hover:after:w-full after:transition-all after:duration-300"
+                href="#">
+                Menubar
+              </a>
+            </li>
+            <li class="flex gap-4 justify-start items-center">
+              <i class="fa-solid fa-check text-gray-600"></i>
+              <a class="relative font-light text-lg after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-[2px] after:w-0 after:bg-gray-600 hover:after:w-full after:transition-all after:duration-300"
+                href="#">
+                Offline support
+              </a>
+            </li>
+            <li class="flex gap-4 justify-start items-center">
+              <i class="fa-solid fa-check text-gray-600"></i>
+              <a class="relative font-light text-lg after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-[2px] after:w-0 after:bg-gray-600 hover:after:w-full after:transition-all after:duration-300"
+                href="#">
+                Customise able menus
+              </a>
+            </li>
+            <li class="flex gap-4 justify-start items-center">
+              <i class="fa-solid fa-check text-gray-600"></i>
+              <a class="relative font-light text-lg after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-[2px] after:w-0 after:bg-gray-600 hover:after:w-full after:transition-all after:duration-300"
+                href="#">
+                Lunch on startup
+              </a>
+            </li>
+            <li class="flex gap-4 justify-start items-center">
+              <i class="fa-solid fa-check text-gray-600"></i>
+              <a class="relative font-light text-lg after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-[2px] after:w-0 after:bg-gray-600 hover:after:w-full after:transition-all after:duration-300"
+                href="#">
+                Tabs(Mac only)
+              </a>
+            </li>
+
+          </ul>
+
+        </div>
+        <div class="pt-12">
+          <img src="assets/imgi_28_asset 66.svg" alt="">
+        </div>
+      </div>
+    </div>
+
+    <!-- grid section glow -->
+
+    <div
+      class="px-6 mt-16 mx-auto max-w-7xl py-12 lg:px-8 lg:mt-24 border border-white rounded-lg  hover:border-yellow-500  ">
+      <h2 class="text-5xl sm:font-semibold mb-14">ToDesktop handles the details</h2>
+      <div class="flex flex-col gap-6 lg:grid lg:grid-cols-3" style="grid-auto-rows: 96px;">
+
+        <div
+          class="row-start-1 row-end-3 group rounded-2xl p-[2px] bg-slate-50 hover:bg-gradient-to-br hover:from-red-200 hover:via-purple-200 hover:to-yellow-200">
+          <div
+            class="bg-white rounded-2xl  w-full h-full p-6 flex gap-6 flex-col items-center group-hover:bg-gradient-to-br group-hover:from-red-100 group-hover:via-purple-100 group-hover:to-yellow-100">
+            <h3 class="text-2xl ">Native Notification</h3>
+            <img src="assets/imgi_29_asset 37.png" alt="">
+          </div>
+        </div>
+
+        <div
+          class="row-start-1 row-end-4 group rounded-2xl p-[2px] bg-slate-50 hover:bg-gradient-to-br hover:from-red-200 hover:via-purple-200 hover:to-yellow-200">
+          <div
+            class="bg-white rounded-2xl  w-full h-full p-6 flex gap-6 flex-col items-center group-hover:bg-gradient-to-br group-hover:from-red-100 group-hover:via-purple-100 group-hover:to-yellow-100">
+            <h3 class="text-2xl ">Native Notification</h3>
+            <p class="text-lg text-center text-light">We’ll ensure the underlying browser is up to date and deliver
+              performance improvements, security patches, & additional features.</p>
+            <img src="assets/imgi_30_asset 38.png" alt="">
+          </div>
+        </div>
+
+        <div
+          class="row-start-1 row-end-3 group rounded-2xl p-[2px] bg-slate-50 hover:bg-gradient-to-br hover:from-red-200 hover:via-purple-200 hover:to-yellow-200">
+          <div
+            class="bg-white rounded-2xl  w-full h-full p-6 flex gap-6 flex-col items-center group-hover:bg-gradient-to-br group-hover:from-red-100 group-hover:via-purple-100 group-hover:to-yellow-100">
+            <h3 class="text-2xl ">Native Notification</h3>
+            <img src="assets/imgi_31_asset 39.png" alt="">
+          </div>
+        </div>
+
+        <div
+          class="row-start-3 row-end-6 group rounded-2xl p-[2px] bg-slate-50 hover:bg-gradient-to-br hover:from-red-200 hover:via-purple-200 hover:to-yellow-200">
+          <div
+            class="bg-white rounded-2xl  w-full h-full p-6 flex gap-6 flex-col items-center group-hover:bg-gradient-to-br group-hover:from-red-100 group-hover:via-purple-100 group-hover:to-yellow-100">
+            <h3 class="text-2xl ">Native Notification</h3>
+            <p class="text-lg text-center text-light">We’ll ensure the underlying browser is up to date and deliver
+              performance improvements, security patches, & additional features.</p>
+            <img src="assets/imgi_32_asset 40.png" alt="">
+          </div>
+        </div>
+        <div
+          class="row-start-4 row-end-6 group rounded-2xl p-[2px] bg-slate-50 hover:bg-gradient-to-br hover:from-red-200 hover:via-purple-200 hover:to-yellow-200">
+          <div
+            class="bg-white rounded-2xl  w-full h-full p-6 flex gap-6 flex-col items-center group-hover:bg-gradient-to-br group-hover:from-red-100 group-hover:via-purple-100 group-hover:to-yellow-100">
+            <h3 class="text-2xl ">Native Notification</h3>
+            <img src="assets/imgi_29_asset 37.png" alt="">
+          </div>
+        </div>
+        <div
+          class="row-start-3 row-end-6 group rounded-2xl p-[2px] bg-slate-50 hover:bg-gradient-to-br hover:from-red-200 hover:via-purple-200 hover:to-yellow-200">
+          <div
+            class="bg-white rounded-2xl  w-full h-full p-6 flex gap-6 flex-col items-center group-hover:bg-gradient-to-br group-hover:from-red-100 group-hover:via-purple-100 group-hover:to-yellow-100">
+            <h3 class="text-2xl ">Native Notification</h3>
+            <p class="text-lg text-center text-light">We’ll ensure the underlying browser is up to date and deliver
+              performance improvements, security patches, & additional features.</p>
+            <img src="assets/imgi_30_asset 38.png" alt="">
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- moving line -->
+
+    <div class="rounded-lg overflow-hidden flex justify-center p-4 px-6 mt-16 mx-auto max-w-[90vw] py-12 ">
+      <div id="lines" class="flex gap-8 p-6">
+        <h3 class="whitespace-nowrap my-0 mx-2 font-semibold text-2xl">Download Analytics</h3> <span>●</span>
+        <h3 class="whitespace-nowrap my-0 mx-2 font-semibold text-2xl">Custom Menus</h3> <span>●</span>
+        <h3 class="whitespace-nowrap my-0 mx-2 font-semibold text-2xl">Multi-window support</h3> <span>●</span>
+        <h3 class="whitespace-nowrap my-0 mx-2 font-semibold text-2xl">Trays</h3> <span>●</span>
+        <h3 class="whitespace-nowrap my-0 mx-2 font-semibold text-2xl">Deep Linking</h3> <span>●</span>
+        <h3 class="whitespace-nowrap my-0 mx-2 font-semibold text-2xl">Download Analytics</h3> <span>●</span>
+        <h3 class="whitespace-nowrap my-0 mx-2 font-semibold text-2xl">Custom Menus</h3> <span>●</span>
+        <h3 class="whitespace-nowrap my-0 mx-2 font-semibold text-2xl">Multi-window support</h3> <span>●</span>
+        <h3 class="whitespace-nowrap my-0 mx-2 font-semibold text-2xl">Trays</h3> <span>●</span>
+        <h3 class="whitespace-nowrap my-0 mx-2 font-semibold text-2xl">Deep Linking</h3> <span>●</span>
+        <h3 class="whitespace-nowrap my-0 mx-2 font-semibold text-2xl">Download Analytics</h3> <span>●</span>
+        <h3 class="whitespace-nowrap my-0 mx-2 font-semibold text-2xl">Custom Menus</h3> <span>●</span>
+        <h3 class="whitespace-nowrap my-0 mx-2 font-semibold text-2xl">Multi-window support</h3> <span>●</span>
+        <h3 class="whitespace-nowrap my-0 mx-2 font-semibold text-2xl">Trays</h3> <span>●</span>
+        <h3 class="whitespace-nowrap my-0 mx-2 font-semibold text-2xl">Deep Linking</h3> <span>●</span>
+      </div>
+    </div>
+    <!-- customers stories section -->
+
+    <div class="custom-container ">
+      <h2 class="text-5xl font-semibold mb-14 ">Customer stories</h2>
+      <div class="rounded-xl flex flex-col lg:flex-row items-end lg:gap-4">
+        <div id="left" class="flex flex-col gap-8 p-8 ">
+          <div class="h-4 w-fit">
+
+            <img src="assets/imgi_33_asset 44.svg" alt="">
+          </div>
+          <h3 class="text-2xl mt-5 text-gray-700 sm:text-3xl sm:mt-8">ClickUp used ToDesktop to get their desktop app in
+            front of customers in days instead of months.</h3>
+          <div id="tag-container" class="flex gap-3 flex-wrap">
+            <div
+              class="flex gap-2 items-center justify-center bg-yellow-50 w-fit border border-yellow-300 px-3 py-1 rounded-md text-yellow-800">
+              <i class="fa-solid fa-check"></i>
+              <span class="font-medium ">Chromeless UI</span>
+
+            </div>
+            <div
+              class="flex gap-2 items-center justify-center bg-yellow-50 w-fit border border-yellow-300 px-3 py-1 rounded-md text-yellow-800">
+              <i class="fa-solid fa-check"></i>
+              <span class="font-medium ">Native spellcheck</span>
+
+            </div>
+            <div
+              class="flex gap-2 items-center justify-center bg-yellow-50 w-fit border border-yellow-300 px-3 py-1 rounded-md text-yellow-800">
+              <i class="fa-solid fa-check"></i>
+              <span class="font-medium ">Task time in menubar</span>
+
+            </div>
+            <div
+              class="flex gap-2 items-center justify-center bg-yellow-50 w-fit border border-yellow-300 px-3 py-1 rounded-md text-yellow-800">
+              <i class="fa-solid fa-check"></i>
+              <span class="font-medium ">Notification count in the dock</span>
+
+            </div>
+            <div
+              class="flex gap-2 items-center justify-center bg-yellow-50 w-fit border border-yellow-300 px-3 py-1 rounded-md text-yellow-800">
+              <i class="fa-solid fa-check"></i>
+              <span class="font-medium ">Global hotkey to create task</span>
+
+            </div>
+          </div>
+          <h3 class="mt-5 text-gray-500 text-lg sm:mt-8">“ToDesktop provided us with a <span class="text-black">polished
+              desktop app</span> in no time. Their expert team guided us through a smooth
+            migration from our outdated legacy desktop app, enabling us to deliver <span class="text-black">new and
+              improved features</span> to our customers within days.”</h3>
+          <div class="flex  items-center gap-1">
+            <img class="rounded-full" src="assets/imgi_34_asset 45.jpg" alt="">
+            <div class="flex flex-col">
+              <h3 class="font-medium text-lg">Zeb Evans</h3>
+              <p class=" text-gray-500 text-lg ">Founder & CEO, <a class="hover:border-b" href="#">ClickUp</a></p>
+            </div>
+
+          </div>
+        </div>
+        <div id="right">
+          <img class="pl-12" src="assets/asset 46.png" alt="">
+        </div>
+
+      </div>
+    </div>
+
+
+    <div class="custom-container flex flex-col lg:flex-row justify-between">
+
+      <div
+        class="row-start-1 row-end-3 group rounded-2xl p-[1px] bg-slate-50 hover:bg-gradient-to-br hover:from-red-200 hover:via-purple-200 hover:to-yellow-200">
+
+        <div
+          class="bg-white rounded-2xl  w-full h-full p-6 flex gap-6 flex-col items-center group-hover:bg-gradient-to-br group-hover:from-red-100 group-hover:via-purple-100 group-hover:to-yellow-100">
+          <div class="flex flex-col gap-8">
+            <div class="flex items-center gap-4">
+
+              <div class="rounded-full bg-blue-400 h-12 w-12 flex items-center justify-center">
+
+                <i class="fa-solid fa-code text-indigo-800"></i>
+              </div>
+              <h3 class="text-2xl font-semibold">Native APIs</h3>
+            </div>
+            <h3 class="mt-5 text-lg sm:mt-8">What sets ToDesktop apart is its seamless integration with native APIs
+              using our existing web codebase. By tapping into APIs like Tray and Notifications, we've crafted an
+              exceptionally polished desktop user experience.</h3>
+            <div class="flex items-center gap-4">
+              <div class="-mr-7 w-12 h-12 flex justify-center items-center rounded-full overflow-hidden">
+                <img src="assets/imgi_36_asset 47.png" class="min-w-16 min-h-16 " alt="">
+              </div>
+
+
+              <div class="w-12 h-12 rounded-full overflow-hidden">
+                <img src="assets/imgi_37_asset 48.jpg" alt="">
+              </div>
+              <div class="flex flex-col items-start">
+                <h3 class="text-2xl font-medium">Rick Pastoor</h3>
+                <span class="hover:border-b border-gray-500 text-gray-500 font-light"><a href="">Rise</a><span>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="row-start-1 row-end-3 group rounded-2xl p-[1px] bg-slate-50 hover:bg-gradient-to-br hover:from-red-200 hover:via-purple-200 hover:to-yellow-200">
+
+        <div
+          class="bg-white rounded-2xl  w-full h-full p-6 flex gap-6 flex-col items-center group-hover:bg-gradient-to-br group-hover:from-red-100 group-hover:via-purple-100 group-hover:to-yellow-100">
+          <div class="flex flex-col gap-8">
+            <div class="flex items-center gap-4">
+
+              <div class="rounded-full bg-blue-400 h-12 w-12 flex items-center justify-center">
+
+                <i class="fa-solid fa-code text-indigo-800"></i>
+              </div>
+              <h3 class="text-2xl font-semibold">Native APIs</h3>
+            </div>
+            <h3 class="mt-5 text-lg sm:mt-8">What sets ToDesktop apart is its seamless integration with native APIs
+              using our existing web codebase. By tapping into APIs like Tray and Notifications, we've crafted an
+              exceptionally polished desktop user experience.</h3>
+            <div class="flex items-center gap-4">
+              <div class="-mr-7 w-12 h-12 flex justify-center items-center rounded-full overflow-hidden">
+                <img src="assets/imgi_36_asset 47.png" class="min-w-16 min-h-16 " alt="">
+              </div>
+
+
+              <div class="w-12 h-12 rounded-full overflow-hidden">
+                <img src="assets/imgi_37_asset 48.jpg" alt="">
+              </div>
+              <div class="flex flex-col items-start">
+                <h3 class="text-2xl font-medium">Rick Pastoor</h3>
+                <span class="hover:border-b border-gray-500 text-gray-500 font-light"><a href="">Rise</a><span>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="row-start-1 row-end-3 group rounded-2xl p-[1px] bg-slate-50 hover:bg-gradient-to-br hover:from-red-200 hover:via-purple-200 hover:to-yellow-200">
+
+        <div
+          class="bg-white rounded-2xl  w-full h-full p-6 flex gap-6 flex-col items-center group-hover:bg-gradient-to-br group-hover:from-red-100 group-hover:via-purple-100 group-hover:to-yellow-100">
+          <div class="flex flex-col gap-8">
+            <div class="flex items-center gap-4">
+
+              <div class="rounded-full bg-blue-400 h-12 w-12 flex items-center justify-center">
+
+                <i class="fa-solid fa-code text-indigo-800"></i>
+              </div>
+              <h3 class="text-2xl font-semibold">Native APIs</h3>
+            </div>
+            <h3 class="mt-5 text-lg sm:mt-8">What sets ToDesktop apart is its seamless integration with native APIs
+              using our existing web codebase. By tapping into APIs like Tray and Notifications, we've crafted an
+              exceptionally polished desktop user experience.</h3>
+            <div class="flex items-center gap-4">
+              <div class="-mr-7 w-12 h-12 flex justify-center items-center rounded-full overflow-hidden">
+                <img src="assets/imgi_36_asset 47.png" class="min-w-16 min-h-16 " alt="">
+              </div>
+
+
+              <div class="w-12 h-12 rounded-full overflow-hidden">
+                <img src="assets/imgi_37_asset 48.jpg" alt="">
+              </div>
+              <div class="flex flex-col items-start">
+                <h3 class="text-2xl font-medium">Rick Pastoor</h3>
+                <span class="hover:border-b border-gray-500 text-gray-500 font-light"><a href="">Rise</a><span>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- image section  -->
+    <div class=" mt-16 mx-auto max-w-7xl  bg-black rounded-xl flex flex-col lg:flex-row gap-6">
+      <div class="px-6 py-12 flex flex-col gap-12">
+        <h3 class="text-lg font-medium text-gray-500">READY TO START BUILDING?</h3>
+        <h1 class="text-5xl text-white font-semibold">Create your desktop app for free*</h1>
+        <h3 class="text-lg font-light text-gray-400">ToDesktop Builder will take you step-by-step through the process of
+          creating your first desktop app in just a few minutes.</h3>
+        <button
+          class="px-10 py-4 font-semibold rounded-lg bg-blue-700 text-white shadow-sm cursor-pointer hover:bg-blue-500">
+          <i class="fa-solid fa-download"></i>
+          <a href=" https://github.com/itxshree511-tech?tab=repositories " target="_blank"> Download now </a>
+        </button>
+        <p class=" text-gray-400 text-sm italic ">*You can create a desktop app and run it on your computer for free.
+          You will only be charged if you want to create a distributable app for your customers.</p>
+      </div>
+
+
+      <img class="lg:w-1/2 pt-6" src="assets/imgi_35_asset 46.png" alt="">
+
+    </div>
+
+    <!-- pricing -->
+
+    <div id="pricing" class="custom-container ">
+      <div class="flex items-start max-w-2xl justify-start ">
+        <h1 class=" text-6xl lg:font-semibold leading-normal ">Choose a plan that fits your needs</h1>
+      </div>
+      <div class="flex flex-col gap-6 lg:flex-row w-auto">
+        <div class="px-8 pt-12 pb-8 flex flex-col gap-6 w-3xl">
+          <h3 class="text-4xl font-medium text-gray-800">Free</h3>
+          <p class="text-2xl font-light">For personal use or testing your app before deploying to customers.</p>
+          <p class="text-lg font-medium"> Key Features</p>
+          <div class="flex items-center gap-2 text-lg text-gray-600">
+            <i class="fa-solid fa-check"></i>
+            <p>Free for personal use</p>
+
+          </div>
+          <div class="flex items-center gap-2 text-lg text-gray-600">
+            <i class="fa-solid fa-check"></i>
+            <p>Free for personal use</p>
+
+          </div>
+          <div class="flex items-center gap-2 text-lg text-gray-600">
+            <i class="fa-solid fa-x"></i>
+            <p>Free for personal use</p>
+
+          </div>
+          <div class="flex items-center gap-2 text-lg text-gray-600">
+            <i class="fa-solid fa-x"></i>
+            <p>Free for personal use</p>
+
+          </div>
+          <a href=" https://github.com/itxshree511-tech?tab=repositories " target="_blank"> <button
+              class="px-8 py-3 w-fit font-semibold rounded-lg bg-white border-2 border-gray-400 cursor-pointer hover:border-gray-300">Read
+              Docs</button></a>
+
+        </div>
+        <div class="px-8 pt-14 pb-8 flex flex-col gap-6 w-3xl">
+          <h3 class="text-4xl font-medium text-gray-800">Essential</h3>
+          <p class="text-2xl font-light">For simple desktop apps.</p>
+          <p class="text-2xl font-light"><span class="font-semibold">$99</span>/month</p>
+          <p class="text-lg font-medium"> Key Features</p>
+          <div class="flex items-center gap-2 text-lg text-gray-600">
+            <i class="fa-solid fa-check"></i>
+            <p>Free for personal use</p>
+
+          </div>
+          <div class="flex items-center gap-2 text-lg text-gray-600">
+            <i class="fa-solid fa-check"></i>
+            <p>Free for personal use</p>
+
+          </div>
+          <div class="flex items-center gap-2 text-lg text-gray-600">
+            <i class="fa-solid fa-x"></i>
+            <p>Free for personal use</p>
+
+          </div>
+          <div class="flex items-center gap-2 text-lg text-gray-600">
+            <i class="fa-solid fa-x"></i>
+            <p>Free for personal use</p>
+
+          </div>
+          <a href=" https://github.com/itxshree511-tech?tab=repositories " target="_blank"><button
+              class="px-8 w-fit py-3  font-semibold rounded-lg bg-white border-2 border-gray-400 cursor-pointer hover:border-gray-300">Read
+              Docs</button></a>
+
+        </div>
+        <div class="px-8 pt-1 pb-8 flex flex-col gap-6 w-3xl">
+          <p class="text-md text-blue-700 font-bold text-right">Most Popular</p>
+          <h3 class="text-4xl font-medium text-gray-800">Professional</h3>
+          <p class="text-2xl font-light">For simple desktop apps.</p>
+          <p class="text-2xl font-light"><span class="font-semibold">$99</span>/month</p>
+          <p class="text-lg font-medium"> Key Features</p>
+          <div class="flex items-center gap-2 text-lg text-gray-600">
+            <i class="fa-solid fa-check"></i>
+            <p>Free for personal use</p>
+
+          </div>
+          <div class="flex items-center gap-2 text-lg text-gray-600">
+            <i class="fa-solid fa-check"></i>
+            <p>Free for personal use</p>
+
+          </div>
+          <div class="flex items-center gap-2 text-lg text-gray-600">
+            <i class="fa-solid fa-x"></i>
+            <p>Free for personal use</p>
+
+          </div>
+          <div class="flex items-center gap-2 text-lg text-gray-600">
+            <i class="fa-solid fa-x"></i>
+            <p>Free for personal use</p>
+
+          </div>
+          <a href=" https://github.com/itxshree511-tech?tab=repositories " target="_blank"> <button
+              class="px-8 py-3 w-fit  font-semibold rounded-lg bg-white border-2 border-gray-400 cursor-pointer hover:border-gray-300">Read
+              Docs</button></a>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- FAQs section -->
+
+    <div id="faqs " class="custom-container">
+      <h1 class="text-5xl font-semibold text-gray-900">FAQs</h1>
+      <div class="grid grid-cols-1 lg:grid-cols-2 mt-6 gap-10 items-start ">
+        <div class="group rounded-xl border border-gray-200 bg-gray-50 p-6">
+          <dt class="flex justify-between items-center" aria-controls="faq-1">
+            <p class="text-lg font-medium">Is ToDesktop For Me?</p>
+            <i class="fa-solid fa-chevron-up -rotate-180 transition-transform duration-300"></i>
+          </dt>
+          <dd id="faq-1" class="hidden font-light text-lg mt-6">
+            <p>That depends! If you would like to distribute your web app to your users as a downloadable desktop app
+              then
+              ToDesktop is for you.</p>
+          </dd>
+        </div>
+        <div class="group rounded-xl border border-gray-200 bg-gray-50 p-6">
+          <dt class="flex justify-between items-center" aria-controls="faq-2">
+            <p class="text-lg font-medium">Is ToDesktop For Me?</p>
+            <i class="fa-solid fa-chevron-up -rotate-180 transition-transform duration-300"></i>
+          </dt>
+          <dd id="faq-2" class="hidden font-light text-lg mt-6">
+            <p>That depends! If you would like to distribute your web app to your users as a downloadable desktop app
+              then
+              ToDesktop is for you.</p>
+          </dd>
+        </div>
+        <div class="group rounded-xl border border-gray-200 bg-gray-50 p-6">
+          <dt class="flex justify-between items-center" aria-controls="faq-3">
+            <p class="text-lg font-medium">Is ToDesktop For Me?</p>
+            <i class="fa-solid fa-chevron-up -rotate-180 transition-transform duration-300"></i>
+          </dt>
+          <dd id="faq-3" class="hidden font-light text-lg mt-6">
+            <p>That depends! If you would like to distribute your web app to your users as a downloadable desktop app
+              then
+              ToDesktop is for you.</p>
+          </dd>
+        </div>
+        <div class="group rounded-xl border border-gray-200 bg-gray-50 p-6">
+          <dt class="flex justify-between items-center" aria-controls="faq-4">
+            <p class="text-lg font-medium">Is ToDesktop For Me?</p>
+            <i class="fa-solid fa-chevron-up -rotate-180 transition-transform duration-300"></i>
+          </dt>
+          <dd id="faq-4" class="hidden font-light text-lg mt-6">
+            <p>That depends! If you would like to distribute your web app to your users as a downloadable desktop app
+              then
+              ToDesktop is for you.</p>
+          </dd>
+        </div>
+        <div class="group rounded-xl border border-gray-200 bg-gray-50 p-6">
+          <dt class="flex justify-between items-center" aria-controls="faq-5">
+            <p class="text-lg font-medium">Is ToDesktop For Me?</p>
+            <i class="fa-solid fa-chevron-up -rotate-180 transition-transform duration-300"></i>
+          </dt>
+          <dd id="faq-5" class="hidden font-light text-lg mt-6">
+            <p>That depends! If you would like to distribute your web app to your users as a downloadable desktop app
+              then
+              ToDesktop is for you.</p>
+          </dd>
+        </div>
+        <div class="group rounded-xl border border-gray-200 bg-gray-50 p-6">
+          <dt class="flex justify-between items-center" aria-controls="faq-6">
+            <p class="text-lg font-medium">Is ToDesktop For Me?</p>
+            <i class="fa-solid fa-chevron-up -rotate-180 transition-transform duration-300"></i>
+          </dt>
+          <dd id="faq-6" class="hidden font-light text-lg mt-6">
+            <p>That depends! If you would like to distribute your web app to your users as a downloadable desktop app
+              then
+              ToDesktop is for you.</p>
+          </dd>
+        </div>
+
+      </div>
+
+      <!-- last section with my github account -->
+
+      <div class="custom-container flex justify-between items-center ">
+        <div>
+          <a href="#" class="flex gap-2 items-center flex-1 ">
+            <img class="max-w-12 max-h-12 object-cover" src="assets/imgi_1_asset 0.png" alt="Logo">
+            <span class="text-lg font-medium font-poppins ">ToDesktop</span>
+          </a>
+        </div>
+        <div class="flex items-center gap-2">
+          <a class="" href="https://github.com/itxshree511-tech?tab=repositories" target="_blank"><i
+              class="fa-brands fa-twitter text-gray-600"></i></a>
+          <a href="https://github.com/itxshree511-tech?tab=repositories" target="_blank"><i
+              class="fa-brands fa-github text-gray-600"></i></a>
+          <p class="text-lg text-gray-700 ">Docomention</p>
+        </div>
+
+      </div>
+
+      <!-- Footer section -->
+      <div class="custom-container flex justify-center items-center">
+        <div class="flex flex-col justify-center items-center gap-4">
+          <div class="flex items-center gap-2 ">
+            <img class="w-4 h-4" src="assets/imgi_38_asset 54.svg" alt="">
+            <p class="text-md text-gray-600">A Y Combinator company.</p>
+          </div>
+          <div>
+            <p class="text-sm text-gray-400 ">© 2024 ToDesktop by Sheraz, Inc. All rights reserved.</p>
+          </div>
+        </div>
+
+      </div>
+
+
+
+  </main>
+
+
+  <script src="script.js"></script>
+</body>
+
+</html>
