@@ -10,6 +10,7 @@
 /* Base Layer */
 @layer base {
   html {
+    overflow-x: hidden;
     scroll-behavior: smooth;
     scrollbar-width: none;
   }
