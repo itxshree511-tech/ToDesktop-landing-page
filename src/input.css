@@ -1,0 +1,33 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+/* Theme Fonts */
+@theme {
+  --font-poppins: "Poppins", sans-serif;
+  --font-inter: "Inter", sans-serif;
+}
+
+/* Base Layer */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+  }
+
+  body {
+    overflow-x: hidden;
+    -ms-overflow-style: none;
+  }
+
+  /* Hide scrollbar Chrome */
+  ::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* Components Layer */
+@layer components {
+  .custom-container {
+    @apply px-6 mt-12 mx-auto max-w-7xl py-12 ;
+  }
+}
